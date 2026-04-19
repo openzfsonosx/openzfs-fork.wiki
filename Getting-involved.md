@@ -20,7 +20,9 @@ The wiki is community-maintained documentation. Contributions are always welcome
 
 ### Chat With the Community
 
-You can help other users solve problems and discuss development in the project chat channels.
+You can also help other users and discuss development on IRC.
+
+- **IRC:** `#openzfs-macos` on Libera.Chat
 
 ### Fix and Report Bugs
 
