@@ -44,3 +44,12 @@ Password:
 Sampling all processes for 10 seconds with 10 milliseconds of run time between samples
 Sampling completed, processing symbols...
 Spindump analysis written to file /tmp/spindump.txt
+
+Copy the output file to an HFS filesystem and reboot.
+```
+
+For real-time help, check the project chat or GitHub Discussions.
+
+### Code
+
+Developers of all experience levels are welcome to contribute. If you would like to help with development, join the conversation in the project chat channels or on GitHub. Create your first PR today!
