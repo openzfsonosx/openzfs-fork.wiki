@@ -16,5 +16,3 @@ See [Administrators](Administrators) for a list of O3XWiki coordinators.
 
 ## Thanks
 
-- Hosting is graciously provided by lundman on his ESXi server.
-- Powered by [MediaWiki](http://www.mediawiki.org/wiki/MediaWiki)
