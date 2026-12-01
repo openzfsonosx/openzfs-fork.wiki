@@ -25,4 +25,4 @@ All are on Libera.Chat:
 - `#smartos`
 - `#openindiana`
 
-Our channel is [#openzfs-macos](IRC-Channel).
+Our channel is [#openzfs-macos](IRC-channel).

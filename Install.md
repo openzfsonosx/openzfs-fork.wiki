@@ -237,7 +237,7 @@ zpool
 
 to confirm everything is installed and configured properly.
 
-You can go ahead and [create your pools](zpool#creating-a-pool) at this point.
+You can go ahead and [create your pools](Zpool#creating-a-pool) at this point.
 
 ### Running ZFS from the Source Build
 
