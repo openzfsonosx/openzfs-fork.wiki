@@ -9,6 +9,7 @@ General OpenZFS usage can be found on the [OpenZFS wiki](http://open-zfs.org). T
 - [Pool upgrade](Pool-upgrade)
 - [Memory utilization](Memory-utilization)
 - [Creating user privileges](Creating-user-privileges)
+- [Spotlight](Spotlight)
 - [Stopping Spotlight etc. from changing ZFS without permission](Stopping-Spotlight-etc.-from-changing-ZFS-without-permission)
 - [Encryption](Encryption)
 - [Bash completion](Bash-completion)

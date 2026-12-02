@@ -101,7 +101,7 @@ ls -l /tank/bob/.zfs/snapshot/yesterday/
 ### Why does OS X Server not allow server storage to be on ZFS?
 OS X Server has been written to only allow the server storage area to be on an HFS-formatted drive.
 
-O3X includes a feature that causes ZFS datasets to identify themselves as HFS. This is enough for OS X Server to allow storage on a ZFS filesystem. HFS mimic is enabled by setting the `com.apple.mimic_hfs` property on a per-dataset basis.
+O3X includes a feature that causes ZFS datasets to identify themselves as HFS. This is enough for OS X Server to allow storage on a ZFS filesystem. HFS mimic is enabled by setting the `com.apple.mimic` property to `hfs` on a per-dataset basis.
 
 As of OS X Server 5.x, it also appears that the Application Store Caching server can only store its cache on HFS. One workaround is to use an HFS-formatted ZVOL:
 
@@ -126,11 +126,11 @@ Sometimes.
 Apple writes some software to only work when stored on HFS. O3X includes a property that causes ZFS filesystems to identify themselves as HFS when enabled. That can help, but there is no guarantee the application will work perfectly, since HFS may have behavior the application depends on.
 
 ```bash
-sudo zfs set com.apple.mimic_hfs=on <dataset>
+sudo zfs set com.apple.mimic=hfs <dataset>
 ```
 
 ### Does Spotlight work?
-Yes. Spotlight works on O3X 1.3.1 and later.
+Yes, once the datasets are set up for it: set `com.apple.mimic=hfs`, and `com.apple.devdisk=on` on each child dataset you want indexed. See [Spotlight](Spotlight).
 
 ### Can Time Machine backups be stored on ZFS?
 Yes. It is possible to host a Time Machine backup within a sparse image on ZFS, or on an HFS-formatted ZVOL on ZFS. See [Time Machine Backups](Time-Machine-Backups).

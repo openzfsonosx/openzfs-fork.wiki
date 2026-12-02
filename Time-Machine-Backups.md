@@ -104,6 +104,6 @@ Time Machine can backup over the network to either HFS+ or APFS target volumes, 
 You have two options from this point on:
 
 1. You can create an HFS+ or APFS target volume on your zpool. There are two ways to do that, explained in the section above about local backups: create the volume as a sparse bundle, or as a zvol.
-2. You can set the properties `com.apple.devdisk` and `com.apple.mimic_hfs` to 'on' on the dataset you wish to put your backups onto, through the `zfs set` command. (note that if you do this through an already mounted dataset, you may have to unmount it and re-mount it again after issuing the `zfs set` commands)
+2. You can set `com.apple.devdisk=on` and `com.apple.mimic=hfs` on the dataset you wish to put your backups onto, through the `zfs set` command. (note that if you do this through an already mounted dataset, you may have to unmount it and re-mount it again after issuing the `zfs set` commands)
 
 You don't need the steps that set the volume as a time machine destination on the server; it's just going to be shared over the network. When you share the volume on the network, follow the instructions at [https://support.apple.com/guide/mac-help/a-shared-folder-time-machine-mac-mchl31533145/mac](https://support.apple.com/guide/mac-help/a-shared-folder-time-machine-mac-mchl31533145/mac) to make it available as a TimeMachine volume.
